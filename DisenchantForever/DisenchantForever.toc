@@ -24,3 +24,4 @@ OwnLoot.lua
 Materials.lua
 Learn.lua
 DisenchantForever.lua
+Trace.lua
