@@ -22,4 +22,4 @@ Trace captures player DE cast events, loot events, bag notification and snapshot
 - Compare existing `/dis status` counts with independently known DE count. No learning changes in this phase.
 - Short tests with Arcane Salvager active, logging any missing API, incomplete snapshots, or capture errors.
 
-Offline test: `lua5.1 herramientas/prueba_trace.lua`. Existing learner test: `lua5.1 herramientas/prueba_aprender.lua`.
+Offline test: `lua5.1 tests/test_trace.lua`. Existing learner test: `lua5.1 herramientas/prueba_aprender.lua`.
